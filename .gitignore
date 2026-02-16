@@ -1,0 +1,17 @@
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Environment
+.env
+.env.local
+
+# Prompts and work logs
+@/.prompts
+WORK-LOG.md
+
+# Node
+node_modules/
