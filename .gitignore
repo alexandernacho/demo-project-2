@@ -13,5 +13,8 @@
 @/.prompts
 WORK-LOG.md
 
+# Internal docs
+docs/
+
 # Node
 node_modules/
