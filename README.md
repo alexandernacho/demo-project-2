@@ -36,9 +36,9 @@ New content drops before each session. Pull from upstream to get the latest.
 
 | Week | Topic | Available |
 |------|-------|-----------|
-| [Week 1](week-1/) | TBA | Feb 23 |
-| [Week 2](week-2/) | TBA | Mar 2 |
-| [Week 3](week-3/) | TBA | Mar 9 |
+| [Week 1](week-1/) | Set-up, Claude Code basics, Creating the Request Document  | Feb 23 |
+| [Week 2](week-2/) | From idea to working product | Mar 2 |
+| [Week 3](week-3/) | Ship and iterate | Mar 9 |
 
 ## Resources
 
@@ -48,7 +48,7 @@ New content drops before each session. Pull from upstream to get the latest.
 
 ## Course details
 
-- **Live sessions:** Wednesdays at 7:00 PM CET
+- **Live sessions:** Thursday at 7:00 PM CET
 - **Start date:** February 23, 2026
 - **Format:** Weekly async content + live sessions
 - **Dashboard:** [productcoder.ai](https://productcoder.ai) (for video content)
