@@ -42,9 +42,10 @@ New content drops before each session. Pull from upstream to get the latest.
 
 ## Resources
 
+- [Recommended Reading](resources/recommended-reading.md) — Articles, videos, and background material. Updated each week. 
 - [Example CLAUDE.md files](resources/example-claude-md/) — Annotated examples to learn from
 - [Example SKILL.md files](resources/example-skill-md/) — Annotated examples to learn from
-- [Recommended Reading](resources/recommended-reading.md) — Articles, videos, and background material
+
 
 ## Course details
 
