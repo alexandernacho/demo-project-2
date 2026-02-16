@@ -27,11 +27,10 @@ A web-based community platform where a host can create a space, members can join
 
 ## Tech stack notes
 
-- **Frontend:** Next.js
-- **Auth:** Supabase Auth, Clerk, or NextAuth
-- **Database:** Supabase (Postgres) or PlanetScale
+- **Framework:** Next.js
+- **Database & Auth:** Supabase
 - **Hosting:** Vercel
-- **File uploads:** Supabase Storage or Cloudinary
+- **File uploads:** Supabase Storage
 
 ## Why this project?
 

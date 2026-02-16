@@ -1,17 +1,18 @@
 # What Will You Build?
 
-Before Week 1, we need you to think about what you want to build during this course. You'll spend 3 weeks building a real product with AI tools — so having a clear idea makes all the difference.
+Before Week 1, we need you to think about what you want to build during this course. You'll spend 3 weeks building a real product with AI tools, so having a clear idea makes all the difference.
 
 ## Complete the worksheet
 
-> **Coming before Week 1** — The worksheet will be available on [productcoder.ai](https://productcoder.ai).
+Fill in the worksheet at https://productcoder.ai/request-builder
 
-The worksheet will walk you through:
-- What problem are you solving? Who is this for?
-- What's the simplest version that proves the idea works? (Phase 1)
-- What does "done" look like after 3 weeks?
-- What would you add after the course? (Phase 2+)
-- Any technical requirements you already know about?
+The request builder walks you through four sections:
+1. The problem you're solving
+2. Who has this problem
+3. Your solution idea
+4. Research and context
+
+Once you've filled in all four sections, it generates a ready-to-paste prompt you can use directly in Claude Code to kick off your project. Save this 
 
 ## Don't have an idea yet?
 
@@ -23,6 +24,8 @@ No problem. Check out our curated project briefs for inspiration:
 
 These are fully scoped projects designed for 3 weeks of building. You can use one as-is or adapt it.
 
+Pro tip: take those ideas and try to fill in the Request Builder fields anyway. It trains you to carefully consider this step of the workflow. 
+
 ## Why this matters
 
-Week 1 starts fast. If you arrive with a scoped idea, you can start building immediately. If you don't, you'll spend valuable session time deciding — and that's time you won't get back.
+Week 1 starts fast. If you arrive with a scoped idea, you can start building immediately. If you don't, you'll spend valuable session time deciding, and that's time you won't get back.

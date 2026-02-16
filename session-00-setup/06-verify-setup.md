@@ -29,7 +29,7 @@ Expected: A version number (skip if you're using VS Code instead)
 From inside your **project repo** folder:
 
 ```bash
-cd ~/Documents/code/Projects/YOUR-PROJECT-NAME
+cd ~/path/to/your/folder/YOUR-PROJECT-NAME
 git remote -v
 ```
 

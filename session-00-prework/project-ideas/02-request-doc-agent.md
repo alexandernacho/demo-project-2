@@ -24,10 +24,10 @@ An AI-powered tool that interviews you about a project or feature request, then 
 
 ## Tech stack notes
 
-- **Frontend:** React or Next.js
-- **AI:** Claude API for conversation and document generation
-- **Backend:** Simple API route (Next.js API routes or Express)
+- **Framework:** Next.js
+- **Database & Auth:** Supabase
 - **Hosting:** Vercel
+- **AI:** Claude API (via Claude Code or direct API calls) for conversation and document generation
 
 ## Why this project?
 

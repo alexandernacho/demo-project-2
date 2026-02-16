@@ -4,8 +4,16 @@ You'll use the terminal throughout this course — to run Claude Code, manage gi
 
 ## Opening Terminal
 
+- **Cursor's integrated terminal** — Inside Cursor, press `` Ctrl + ` `` (backtick) to open the built-in terminal. This is the most convenient option when you're already working in Cursor.
 - **Terminal.app** comes pre-installed on macOS. Find it in `Applications > Utilities > Terminal`, or press `Cmd + Space` and type "Terminal".
-- **Cursor's integrated terminal** — Inside Cursor, press `` Ctrl + ` `` (backtick) to open the built-in terminal. This is usually the most convenient option.
+
+## Recommended: iTerm2
+
+If you plan to spend real time in the terminal (and you will), install [iTerm2](https://iterm2.com/). It's a free replacement for Terminal.app with better split panes, search, autocomplete, and overall a much smoother experience. Terminal.app works fine, but iTerm2 is what most developers actually use on macOS.
+
+1. Download from [iterm2.com](https://iterm2.com/)
+2. Move it to your Applications folder
+3. Open it and use it in place of Terminal.app going forward
 
 ## Essential commands
 

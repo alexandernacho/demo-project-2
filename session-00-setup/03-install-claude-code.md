@@ -1,4 +1,4 @@
-# Step 2: Install Claude Code
+# Step 3: Install Claude Code
 
 Claude Code is a command-line AI assistant that lives in your terminal. It can read your codebase, write code, run commands, and help you build software.
 
@@ -14,7 +14,7 @@ Claude Code is a command-line AI assistant that lives in your terminal. It can r
 
 ## Installation
 
-Install Claude Code globally via npm:
+Open a terminal and install Claude Code globally via npm. If you don't have a separate terminal app, use the built-in terminal inside Cursor (press `` Ctrl + ` ``).
 
 ```bash
 npm install -g @anthropic-ai/claude-code
@@ -24,7 +24,7 @@ For the full official installation guide, see: [Anthropic's Claude Code document
 
 ## First launch
 
-1. Open your terminal
+1. Open your terminal (or Cursor's built-in terminal)
 2. Navigate to any folder
 3. Run:
    ```bash
@@ -39,7 +39,6 @@ For the full official installation guide, see: [Anthropic's Claude Code document
   sudo npm install -g @anthropic-ai/claude-code
   ```
 - If `npm` is not found, make sure Node.js is installed and your terminal is restarted.
-- Claude Code works in any terminal: Terminal.app, iTerm2, or the integrated terminal in Cursor/VS Code.
 
 ## Verify it works
 
@@ -57,4 +56,4 @@ You should see a version number printed. If so, you're good.
 
 ---
 
-Next: [Step 3: Install Cursor](03-install-cursor.md)
+Next: [Step 4: Terminal Basics](04-terminal-basics.md)

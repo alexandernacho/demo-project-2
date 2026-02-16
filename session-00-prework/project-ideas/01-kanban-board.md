@@ -25,10 +25,10 @@ A web-based Kanban board where users can create columns (e.g., To Do, In Progres
 
 ## Tech stack notes
 
-- **Frontend:** React or Next.js
-- **Drag-and-drop:** A library like `dnd-kit` or `react-beautiful-dnd`
-- **Backend/Database:** Supabase, Firebase, or a simple API with SQLite
-- **Hosting:** Vercel or Netlify
+- **Framework:** Next.js
+- **Database & Auth:** Supabase
+- **Hosting:** Vercel
+- **Drag-and-drop:** `dnd-kit` (lightweight, modern, well-maintained)
 
 ## Why this project?
 
